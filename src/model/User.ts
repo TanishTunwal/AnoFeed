@@ -1,6 +1,6 @@
 import mongoose,{Schema,Document} from "mongoose";//for typesafety we used document
 
-export interface Message extends Document{
+export interface Message extends Document{//data ka type define kar diya ki kis format me aayega
     content : string,
     createdAt : Date
 }
@@ -25,13 +25,13 @@ export interface User extends Document{
     verifyCodeExpiry : Date,
     isVerified : boolean,
     isAcceptingMessage : boolean,
-    message : Message[]
+    messages : Message[]
 }
 
-const UserSchema : Schema<User> = new Schema({
+const UserSchema : Schema<User> = new Schema({//syntax kinda to use interface defined
     username : {
         type : String,
-        required : [true, "Username is required"],
+        required : [true, "Username is required"],//custom message if not there
         trim : true,
         unique : true
     },
@@ -62,9 +62,10 @@ const UserSchema : Schema<User> = new Schema({
         type : Boolean,
         default : false
     },
-    message: [MessageSchema]
+    messages: [MessageSchema]
 });
 
+//nextjs run on edge so may be running prev or may be first time 
 const UserModel = mongoose.models.User as mongoose.Model<User> || mongoose.model<User>("User",UserSchema)
 
 export default UserModel

@@ -1,0 +1,2 @@
+we have import similar kinda outside layout.tsx and page.tsx so that we can create 
+(app)(nothing just we dont cunt in routing) and can use same route for dashboard as well

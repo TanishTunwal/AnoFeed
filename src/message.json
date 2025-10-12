@@ -1,0 +1,17 @@
+[
+    {
+        "title": "Welcome to Next.js App",
+        "content": "Thank you for trying out our application. Let us know if you have any questions!",
+        "received": "2 hours ago"
+    },
+    {
+        "title": "New Feature Released",
+        "content": "We've added support for dark mode. Go to your settings to enable it now!",
+        "received": "30 minutes ago"
+    },
+    {
+        "title": "Maintenance Notice",
+        "content": "Our servers will undergo maintenance tonight from 12 AM to 2 AM. Expect brief downtime.",
+        "received": "10 minutes ago"
+    }
+]
